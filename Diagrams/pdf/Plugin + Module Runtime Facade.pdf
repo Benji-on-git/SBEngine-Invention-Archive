@@ -1,0 +1,17 @@
+             +------------------------+
+             | Plugin: WorldEditX     |
+             +------------------------+
+                       |
+              Uses SBEngine API
+                       |
+             +------------------------+
+             | SBEngine Facade Layer  |
+             | - Protocol bridge      |
+             | - Scheduler proxy      |
+             | - Config manager       |
+             +------------------------+
+                       |
+             Delegates to Core Modules
+             +----------------------------+
+             | sbnetwork | sbconfig | sbtask |
+             +----------------------------+

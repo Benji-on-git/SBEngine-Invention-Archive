@@ -1,0 +1,12 @@
+                    +-----------------------------+
+                    |    SBTaskScheduler          |
+                    |-----------------------------|
+                    | Checks Runtime Tier         |
+                    | Schedules Optimally         |
+                    +-------------+---------------+
+                                  |
+         +------------------------+--------------------------+
+         |                        |                          |
+ [Tier 1: Low-End]         [Tier 2: Mid]              [Tier 3: High-End]
+  - Linear tasks           - Parallel processing       - Async + batching
+  - No compression         - Basic culling             - Memory caching

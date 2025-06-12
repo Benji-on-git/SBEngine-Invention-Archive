@@ -1,0 +1,25 @@
+# SBEngine Provisional Patent Application
+
+**Title**: "Dynamic Argument Processing for Modular Game Engine Protocols"
+
+## Abstract:
+A system and method for real-time argument resolution across multiple protocol versions using a dynamic registry and tiered hardware execution logic.
+
+## Claims:
+1. A software engine comprising:
+   - A protocol version registry;
+   - A version-aware argument processor;
+   - A hardware-tiered executor.
+
+## Description:
+- SBEngine enables cross-version compatibility for multiplayer clients (e.g., Minecraft 1.20.1 ↔ 1.21.5) using modular adapters and execution logic.
+- Arguments are translated at runtime using a centralized registry.
+- Execution is optimized based on CPU/memory tier classification.
+
+## Figures:
+- Fig. 1: SBEngine Module Layer Diagram
+- Fig. 2: Dynamic Argument Flow
+- Fig. 3: Hardware Tier Classification Flowchart
+- Fig. 4: Protocol Adapter Registry Lookup
+
+## Code Appendix:
